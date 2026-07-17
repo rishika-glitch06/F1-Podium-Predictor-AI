@@ -1,0 +1,120 @@
+/* ===========================
+   F1 Podium Predictor AI
+=========================== */
+
+.main{
+    background:#0f172a;
+    color:white;
+}
+
+h1,h2,h3,h4,h5{
+    color:white;
+}
+
+.block-container{
+    padding-top:2rem;
+    padding-bottom:2rem;
+}
+
+.metric-card{
+
+    background:#1e293b;
+
+    border-radius:18px;
+
+    padding:20px;
+
+    border:1px solid #334155;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+
+    transition:.25s;
+}
+
+.metric-card:hover{
+
+    transform:translateY(-4px);
+
+}
+
+.prediction-card{
+
+    background:linear-gradient(135deg,#dc2626,#991b1b);
+
+    border-radius:22px;
+
+    padding:28px;
+
+    color:white;
+
+    text-align:center;
+
+    box-shadow:0 20px 35px rgba(0,0,0,.4);
+
+}
+
+.success-card{
+
+    background:#15803d;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    color:white;
+
+    font-weight:bold;
+
+}
+
+.fail-card{
+
+    background:#b91c1c;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    color:white;
+
+    font-weight:bold;
+
+}
+
+.sidebar .sidebar-content{
+
+    background:#111827;
+
+}
+
+.stButton>button{
+
+    width:100%;
+
+    background:#dc2626;
+
+    color:white;
+
+    border:none;
+
+    border-radius:12px;
+
+    padding:12px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+}
+
+.stButton>button:hover{
+
+    background:#991b1b;
+
+}
+
+hr{
+
+    border:.5px solid #334155;
+
+}
